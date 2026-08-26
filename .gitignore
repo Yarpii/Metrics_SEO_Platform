@@ -1,0 +1,57 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+storage/logs/*
+
+# Cache
+.php-cs-fixer.cache
+.phpunit.result.cache
+bootstrap/cache/*.php
+
+# Testing
+/coverage/
+.phpunit.cache/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# Database
+*.sqlite
+*.db
+
+# Uploads
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Session files
+storage/framework/sessions/*
+!storage/framework/sessions/.gitkeep
+
+# View cache
+storage/framework/views/*
+!storage/framework/views/.gitkeep

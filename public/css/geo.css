@@ -1,0 +1,58 @@
+.geo-tool {
+  padding: 30px 0;
+}
+
+.geo-tool h1 {
+  color: #1e3a8a;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.geo-tool p {
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.geo-form {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.geo-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.geo-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.geo-results {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.geo-results h2 {
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.geo-results ul {
+  list-style: none;
+  padding: 0;
+}
+
+.geo-results li {
+  margin: 5px 0;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 4px;
+}

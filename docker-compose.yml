@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: metrics-web
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+      - ./docker/apache/000-default.conf:/etc/apache2/sites-available/000-default.conf
+    environment:
+      - DB_HOST=db
+      - DB_NAME=metrics
+      - DB_USER=metrics
+      - DB_PASS=metrics
+      - APP_URL=http://localhost:8080
+      - APP_DEBUG=true
+      - APP_KEY=base64:ieo4DoQw9Ug69/7BgUmm3Ut94PwEklEvqfOzV7BfA1A=
+    depends_on:
+      - db
+    networks:
+      - metrics-network
+
+  db:
+    image: mariadb:11
+    container_name: metrics-db
+    environment:
+      - MYSQL_ROOT_PASSWORD=rootpassword
+      - MYSQL_DATABASE=metrics
+      - MYSQL_USER=metrics
+      - MYSQL_PASSWORD=metrics
+    volumes:
+      - db-data:/var/lib/mysql
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    ports:
+      - "3306:3306"
+    networks:
+      - metrics-network
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: metrics-phpmyadmin
+    ports:
+      - "8081:80"
+    environment:
+      - PMA_HOST=db
+      - PMA_USER=metrics
+      - PMA_PASSWORD=metrics
+    depends_on:
+      - db
+    networks:
+      - metrics-network
+
+volumes:
+  db-data:
+
+networks:
+  metrics-network:
+    driver: bridge

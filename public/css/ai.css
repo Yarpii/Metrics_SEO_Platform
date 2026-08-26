@@ -1,0 +1,58 @@
+.ai-tool {
+  padding: 30px 0;
+}
+
+.ai-tool h1 {
+  color: #1e3a8a;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.ai-tool p {
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.ai-form {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.ai-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.ai-form textarea {
+  width: 100%;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  padding: 10px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.ai-results {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.ai-results h2 {
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.generated-content {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 15px;
+  line-height: 1.5;
+  color: #1e293b;
+  white-space: pre-line;
+}

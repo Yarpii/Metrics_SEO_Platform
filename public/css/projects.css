@@ -1,0 +1,84 @@
+.projects-page {
+  padding: 30px 0;
+}
+
+.projects-page h1 {
+  color: #1e3a8a;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.projects-page p {
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.project-form {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.project-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.project-form input,
+.project-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.project-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.project-item {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.project-item h3 {
+  margin: 0 0 5px 0;
+  color: #0f172a;
+}
+
+.project-item p {
+  margin-bottom: 5px;
+}
+
+.project-item small {
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.status {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+.status.active { background: #22c55e; color: #fff; }
+.status.paused { background: #eab308; color: #111; }
+.status.completed { background: #3b82f6; color: #fff; }
+
+.no-projects {
+  text-align: center;
+  color: #64748b;
+  font-style: italic;
+}
