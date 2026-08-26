@@ -418,8 +418,8 @@ VALUES
  1, 5),
 
 ('Custom SEO Framework', 'custom-framework',
- 'Maatwerk ontwikkeling: complete SEO automation frameworks, API\'s en dashboards op verzoek.',
- NULL, 9997.00, 4997.00, 'custom',
+  'Maatwerk ontwikkeling: complete SEO automation frameworks, API\'s en dashboards op verzoek.',
+  0.00, 9997.00, 4997.00, 'custom',
  JSON_OBJECT(
   'type', 'Projectbased',
   'full_development', true,
